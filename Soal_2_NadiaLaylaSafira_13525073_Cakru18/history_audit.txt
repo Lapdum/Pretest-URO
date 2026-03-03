@@ -1,0 +1,30 @@
+  921  git config --global credential.helper
+  922  sudo apt-get install libsecret-1-0 libsecret-1-dev
+  923  git config --global credential.helper libsecret
+  924  git credential reject
+  925  git checkout v2]
+  926  git checkout v2
+  927  git push origin v2
+  928  git status > bukti_status.txt
+  929  git log --graph --oneline --all > riwayat_git.txt 
+  930  git commit -m "changes"
+  931  git add bukti_status.txt
+  932  git add riwayat_git.txt
+  933  git commit -m "changes"
+  934  git push origin v2
+  935  git init
+  936  uname -sr && whoami
+  937  sudo apt update
+  938  sudo apt-get install build-essential
+  939  which g++ > compiler_trace.log && g++ --version | head -n 1 >> compiler_trace.log
+  940  ~/recover_ops
+  941  cd ~/recovery_ops
+  942  curl -0 https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+  943  curl -o URO.txt https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+  944  curl -o system_raw.txt https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+  945  cat system_raw.txt | head -n 1260 | tail -n 1250 > recovered_sector.txt
+  946  head -n 1260 system_raw.txt | tail -1251
+  947  head -n 5 system_raw.txt | tail -1
+  948  head -n 1260 system_raw.txt | tail -11
+  949  cat system_raw.txt | head -n 1260 | tail -n 11 > recovered_sector.txt
+  950  code recovered_sector.txt

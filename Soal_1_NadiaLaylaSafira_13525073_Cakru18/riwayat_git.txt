@@ -1,0 +1,7 @@
+* a5defcb riwayat git added
+*   65847f4 fixed merge
+|\  
+| * 60564ec version 1
+* | a768b91 ini versi 2
+|/  
+* 553dfab inisiasi github
